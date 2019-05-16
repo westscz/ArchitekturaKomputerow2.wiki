@@ -7,8 +7,8 @@ as -g -o prog.o prog.s
 ld -o prog prog.o
 ```
 
-Pierwszy z nich to **kompilator**. Tworzy on plik wynikowy *prog.out*, flaga -g jest potrzebna aby wygenerować tablice dla narzędzia *gdb*.
-Drugi z nich to **konsolidator**. Tworzy on plik wynikowy *prog* który możemy uruchomić następnie za pomocą komendy
+Pierwszy z nich to **kompilator**. Tworzy on plik wynikowy _prog.out_, flaga -g jest potrzebna aby wygenerować tablice dla narzędzia _gdb_.
+Drugi z nich to **konsolidator**. Tworzy on plik wynikowy _prog_ który możemy uruchomić następnie za pomocą komendy
 
     ./prog
 

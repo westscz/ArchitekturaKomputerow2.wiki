@@ -1,2 +1,2 @@
 fmt:
-	prettier *.md
+	prettier *.md --write

@@ -2,7 +2,7 @@
 
 ## Wywolanie funkcji
 
-Funkcje wywołujemy za pomocą instrukcji *call*.  Dzięki temu na stos trafi adres do którego funkcja ma wrócić po wykonaniu działania (w przeciwności do instrukcji *jmp* która tego nie zapewnia). Jeżeli nasza funkcja potrzebuje jakieś wartości wejściowe, należy je tutaj wprowadzić przed wywołaniem funkcji w kolejności odwrotnej. W tym przykładzie funkcja na wejście przyjmuje liczbę (spod %eax), oraz adres bufora (spod $out). Jeżeli nasza funkcja zwraca jakąś wartość, należy ją po wykonaniu funkcji pobrać ze stosu. Działanie na wartościach globalnych jest raczej niemiło widziane. Dobrze widziane jest także sprzątanie po funkcji (pop wszystkich wartości jakie wprowadzono co jest wygodniejsze, bądź nadpisanie ich w pamięci zerami).
+Funkcje wywołujemy za pomocą instrukcji _call_. Dzięki temu na stos trafi adres do którego funkcja ma wrócić po wykonaniu działania (w przeciwności do instrukcji _jmp_ która tego nie zapewnia). Jeżeli nasza funkcja potrzebuje jakieś wartości wejściowe, należy je tutaj wprowadzić przed wywołaniem funkcji w kolejności odwrotnej. W tym przykładzie funkcja na wejście przyjmuje liczbę (spod %eax), oraz adres bufora (spod \$out). Jeżeli nasza funkcja zwraca jakąś wartość, należy ją po wykonaniu funkcji pobrać ze stosu. Działanie na wartościach globalnych jest raczej niemiło widziane. Dobrze widziane jest także sprzątanie po funkcji (pop wszystkich wartości jakie wprowadzono co jest wygodniejsze, bądź nadpisanie ich w pamięci zerami).
 
 ```asm
  push $out
