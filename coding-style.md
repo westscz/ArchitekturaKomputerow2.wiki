@@ -2,8 +2,14 @@
 
 ## Wcięcia
 
-Instrukcja kolumna 17 (4 tab)
-Dane od kolumny 25 (6 tab)
+```asm
+label:          inst    $var1, %reg             // comment
+```
+
+Labelka: kolumna 0 (0 tab)
+Instrukcja: kolumna 17 (4 tab)
+Dane: kolumna 25 (6 tab)
+Komentarz: kolumna 49 (12 tab)
 
 ```asm
 _start:         movl    $rozmiar, %edx
@@ -35,3 +41,5 @@ Literatura
 - http://www.sourceformat.com/pdf/asm-coding-standard-hyde.pdf
 - http://www.sourceformat.com/pdf/asm-coding-standard-brown.pdf
 - http://www.sourceformat.com/pdf/asm-coding-standard-cady.pdf
+- https://blog.klauspost.com/asmfmt-assembler-formatter/
+- https://github.com/klauspost/asmfmt#formatting
